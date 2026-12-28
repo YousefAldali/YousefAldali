@@ -10,8 +10,6 @@ I graduated from the University of Birmingham in 2026 with a BSc in Artificial I
 
 ### [AgentMedic](https://github.com/YousefAldali/AgentMedic)
 
-<a href="https://github.com/YousefAldali/AgentMedic"><img src="images/agentmedic.png" alt="AgentMedic dashboard during an incident: two agents are failing and a rollback is waiting for approval"></a>
-
 An agent that looks after other agents. It notices when one starts failing or quietly giving wrong answers, works out why, and applies the fix. Anything risky waits for a person to approve it. I built it for the HUMAIN Future AI Builders Hackathon.
 
 In a scripted benchmark of 11 failure scenarios it recovered from all of them, in 34.5 seconds on average. A retry-and-restart baseline recovered from none.
@@ -27,8 +25,6 @@ Macro-F1 was 0.82 on C# and 0.66 on both Python and Java. In a study with 30 par
 PyTorch, Hugging Face, Flask, React
 
 ### [Care-home guidance robot](https://github.com/YousefAldali/FY_Robotics)
-
-<a href="https://github.com/YousefAldali/FY_Robotics"><img src="images/care-home.jpg" width="420" alt="Top-down view of the simulated care home in Webots"></a>
 
 A simulated robot that guides people with dementia around a care home without crowding them. It maps the building with LiDAR, then plans routes using a version of A* that treats personal space as a cost. Built with [FK-75](https://github.com/FK-75).
 
