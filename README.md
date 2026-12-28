@@ -1,17 +1,3 @@
-```
- +------------------+-------------------------+
- |  bedroom         |               kitchen   |
- |                  |                         |
- |   [R]. .                          . . > X  |
- |          .                      .          |
- |            .      ( you )     .            |
- |              .               .             |
- |                . . . . . . .               |
- |                  |                         |
- +------------------+-------------------------+
-   my robot, going around you instead of through you
-```
-
 ### Hey, I'm Yousef
 
 I build AI agents, and things that keep AI agents from messing up.<br>AI & Computer Science, University of Birmingham '26. Arabic and English.
@@ -35,7 +21,7 @@ I build AI agents, and things that keep AI agents from messing up.<br>AI & Compu
 
 **[Code Analyser](https://github.com/YousefAldali/AI-Powered-Educational-Code-Analyzer)**<br>Finds the bug in a student's code and explains why it's a bug.
 
-**[Care-home robot](https://github.com/YousefAldali/FY_Robotics)**<br>The one in the drawing. Made with [FK-75](https://github.com/FK-75).
+**[Care-home robot](https://github.com/YousefAldali/FY_Robotics)**<br>Guides people around a simulated care home without crowding them. Made with [FK-75](https://github.com/FK-75).
 
 **[Service Monitor](https://github.com/YousefAldali/service-monitor)**<br>Is it down? Runs on Kubernetes.
 
