@@ -1,56 +1,46 @@
-# Yousef Aldali
+```
+ +------------------+-------------------------+
+ |  bedroom         |               kitchen   |
+ |                  |                         |
+ |   [R]. .                          . . > X  |
+ |          .                      .          |
+ |            .      ( you )     .            |
+ |              .               .             |
+ |                . . . . . . .               |
+ |                  |                         |
+ +------------------+-------------------------+
+   my robot, going around you instead of through you
+```
 
-I build software around language models. Much of the work below is about the part where they get things wrong: catching it, measuring it, and deciding what the model shouldn't be trusted with.
+### Hey, I'm Yousef
 
-I graduated from the University of Birmingham in 2026 with a BSc in Artificial Intelligence and Computer Science. I work in Arabic and English, and so do two of the projects below.
+I build AI agents, and things that keep AI agents from messing up.<br>AI & Computer Science, University of Birmingham '26. Arabic and English.
 
-[LinkedIn](https://linkedin.com/in/yousef-aldali) · [yousef13aldali@gmail.com](mailto:yousef13aldali@gmail.com)
+<samp><a href="https://linkedin.com/in/yousef-aldali">linkedin</a> . <a href="mailto:yousef13aldali@gmail.com">email</a> . <a href="https://github.com/YousefAldali?tab=repositories">all repos</a></samp>
 
-## Selected work
+<table>
+<tr>
+<td valign="top" width="50%">
 
-### [AgentMedic](https://github.com/YousefAldali/AgentMedic)
+#### Agents and LLMs
 
-An agent that looks after other agents. It notices when one starts failing or quietly giving wrong answers, works out why, and applies the fix. Anything risky waits for a person to approve it. I built it for the HUMAIN Future AI Builders Hackathon.
+**[AgentMedic](https://github.com/YousefAldali/AgentMedic)**<br>An AI agent that fixes other AI agents, and asks first when the fix is risky.
 
-In a scripted benchmark of 11 failure scenarios it recovered from all of them, in 34.5 seconds on average. A retry-and-restart baseline recovered from none.
+**[Omni-Ops](https://github.com/YousefAldali/Capstone_Project-)**<br>Transit refunds in Arabic, English and Arabizi. The model reads, the code decides. Team project.
 
-Python, Streamlit
+</td>
+<td valign="top" width="50%">
 
-### [Educational Code Analyser](https://github.com/YousefAldali/AI-Powered-Educational-Code-Analyzer)
+#### Everything else
 
-My final-year project. Students paste in Python, Java or C# and get an explanation of what's wrong and why, not only a flagged line. Static analysis runs first, then a CodeBERT classifier I fine-tuned for each language, then Qwen2.5-Coder writes the explanation.
+**[Code Analyser](https://github.com/YousefAldali/AI-Powered-Educational-Code-Analyzer)**<br>Finds the bug in a student's code and explains why it's a bug.
 
-Macro-F1 was 0.82 on C# and 0.66 on both Python and Java. In a study with 30 participants it scored 71.8 on the System Usability Scale.
+**[Care-home robot](https://github.com/YousefAldali/FY_Robotics)**<br>The one in the drawing. Made with [FK-75](https://github.com/FK-75).
 
-PyTorch, Hugging Face, Flask, React
+**[Service Monitor](https://github.com/YousefAldali/service-monitor)**<br>Is it down? Runs on Kubernetes.
 
-### [Care-home guidance robot](https://github.com/YousefAldali/FY_Robotics)
+</td>
+</tr>
+</table>
 
-A simulated robot that guides people with dementia around a care home without crowding them. It maps the building with LiDAR, then plans routes using a version of A* that treats personal space as a cost. Built with [FK-75](https://github.com/FK-75).
-
-Over 48 trials, the most cautious setting also took the shorter route: 34.6 m on average, against 42.0 m for the baseline. It received the highest grade in the module.
-
-Python, Webots, BreezySLAM
-
-### [Omni-Ops](https://github.com/YousefAldali/Capstone_Project-)
-
-A fares and refunds assistant for a fictional transit authority, in Arabic, English and Arabizi. The model reads the message, but ordinary code decides the refund. When we let the model run the process itself, it got the refund flag right in 7 of 22 cases. The fixed workflow got all 22.
-
-This was a six-person capstone at SDAIA Academy.
-
-Python, FastAPI, Ollama
-
-### [Service Monitor](https://github.com/YousefAldali/service-monitor)
-
-A small uptime dashboard that checks a list of sites every 30 seconds. It runs in Docker containers on a local Kubernetes cluster.
-
-Node, React, Docker, Kubernetes
-
-## Before and alongside the code
-
-- **Cybersecurity awareness trainer, 2026.** Ran sessions for more than 1,500 employees at organisations including Alinma Bank, KAFD and NADEC.
-- **Saudi Telecom Company, 2022–23.** Volunteer assistant project manager on a digital literacy campaign that taught 200+ older people to use government apps.
-- **Mbeta, 2022–23.** Co-founded a medical scrubs brand and handled the product design, website and supply chain.
-- **Afya Medical Group, 2019–21.** Ran online sales on Amazon and Noon.
-
-Certifications: CompTIA Security+ (2021), McKinsey Forward (2024), Power BI from Tuwaiq Academy (2025), Cloud Security Fundamentals from Misk (2025).
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-333333?style=flat-square&logo=flask&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
